@@ -1,0 +1,64 @@
+{
+  "employees": [
+    {
+      "employee_id": "AMC001",
+      "name": "Rahul Sharma",
+      "position": "Municipal Commissioner",
+      "department": "Administration",
+      "location": "Adibatla, Hyderabad",
+      "email": "rahul.sharma@adibatlamc.gov.in",
+      "contact": "987654321"
+    },
+    {
+      "employee_id": "AMC002",
+      "name": "Priya Reddy",
+      "position": "Urban Planner",
+      "department": "Town Planning",
+      "location": "Adibatla, Hyderabad",
+      "email": "priya.reddy@adibatlamc.gov.in",
+      "contact": "876543210"
+    },
+    {
+      "employee_id": "AMC003",
+      "name": "Vikram Singh",
+      "position": "Sanitation Supervisor",
+      "department": "Public Health",
+      "location": "Adibatla, Hyderabad",
+      "email": "vikram.singh@adibatlamc.gov.in",
+      "contact": "765432109"
+    },
+    {
+      "employee_id": "AMC004",
+      "name": "Ananya Patel",
+      "position": "Tax Officer",
+      "department": "Revenue",
+      "location": "Adibatla, Hyderabad",
+      "email": "ananya.patel@adibatlamc.gov.in",
+      "contact": "654321098"
+    },
+    {
+      "employee_id": "AMC005",
+      "name": "Suresh Kumar",
+      "position": "Engineer",
+      "department": "Public Works",
+      "location": "Adibatla, Hyderabad",
+      "email": "suresh.kumar@adibatlamc.gov.in",
+      "contact": "543210987"
+    },
+    {
+      "employee_id": "AMC006",
+      "name": "Meena Desai",
+      "position": "Health Inspector",
+      "department": "Public Health",
+      "location": "Adibatla, Hyderabad",
+      "email": "meena.desai@adibatlamc.gov.in",
+      "contact": "432109876"
+    }
+  ],
+  "metadata": {
+    "organization": "Adibatla Municipal Corporation",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "country": "India"
+  }
+}
